@@ -155,11 +155,11 @@ Google Meet–style video calls with live chat.<br>
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [AdFree Tube 2.3.7](https://github.com/rajkumar30598/Adfree-tube-landing/releases/tag/v2.3.7) in [rajkumar30598/Adfree-tube-landing](https://github.com/rajkumar30598/Adfree-tube-landing)
-2. 🚀 Published release [AdFree Tube 2.3.6](https://github.com/rajkumar30598/Adfree-tube-landing/releases/tag/v2.3.6) in [rajkumar30598/Adfree-tube-landing](https://github.com/rajkumar30598/Adfree-tube-landing)
-3. 🚀 Published release [AdFree Tube 2.3.5](https://github.com/rajkumar30598/Adfree-tube-landing/releases/tag/v2.3.5) in [rajkumar30598/Adfree-tube-landing](https://github.com/rajkumar30598/Adfree-tube-landing)
-4. 🚀 Published release [AdFree Tube 2.3.4](https://github.com/rajkumar30598/Adfree-tube-landing/releases/tag/v2.3.4) in [rajkumar30598/Adfree-tube-landing](https://github.com/rajkumar30598/Adfree-tube-landing)
-5. 🚀 Published release [AdFree Tube 2.3.3](https://github.com/rajkumar30598/Adfree-tube-landing/releases/tag/v2.3.3) in [rajkumar30598/Adfree-tube-landing](https://github.com/rajkumar30598/Adfree-tube-landing)
+1. 🎉 Merged PR [#1](https://github.com/rajkumar30598/dev-path/pull/1) in [rajkumar30598/dev-path](https://github.com/rajkumar30598/dev-path)
+2. 💪 Opened PR [#1](https://github.com/rajkumar30598/dev-path/pull/1) in [rajkumar30598/dev-path](https://github.com/rajkumar30598/dev-path)
+3. 🚀 Published release [AdFree Tube 2.3.7](https://github.com/rajkumar30598/Adfree-tube-landing/releases/tag/v2.3.7) in [rajkumar30598/Adfree-tube-landing](https://github.com/rajkumar30598/Adfree-tube-landing)
+4. 🚀 Published release [AdFree Tube 2.3.6](https://github.com/rajkumar30598/Adfree-tube-landing/releases/tag/v2.3.6) in [rajkumar30598/Adfree-tube-landing](https://github.com/rajkumar30598/Adfree-tube-landing)
+5. 🚀 Published release [AdFree Tube 2.3.5](https://github.com/rajkumar30598/Adfree-tube-landing/releases/tag/v2.3.5) in [rajkumar30598/Adfree-tube-landing](https://github.com/rajkumar30598/Adfree-tube-landing)
 <!--END_SECTION:activity-->
 
 ---
