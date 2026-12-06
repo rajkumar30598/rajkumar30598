@@ -155,11 +155,11 @@ Google Meet–style video calls with live chat.<br>
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/rajkumar30598/dev-path/pull/1) in [rajkumar30598/dev-path](https://github.com/rajkumar30598/dev-path)
-2. 💪 Opened PR [#1](https://github.com/rajkumar30598/dev-path/pull/1) in [rajkumar30598/dev-path](https://github.com/rajkumar30598/dev-path)
-3. 🚀 Published release [AdFree Tube 2.3.7](https://github.com/rajkumar30598/Adfree-tube-landing/releases/tag/v2.3.7) in [rajkumar30598/Adfree-tube-landing](https://github.com/rajkumar30598/Adfree-tube-landing)
-4. 🚀 Published release [AdFree Tube 2.3.6](https://github.com/rajkumar30598/Adfree-tube-landing/releases/tag/v2.3.6) in [rajkumar30598/Adfree-tube-landing](https://github.com/rajkumar30598/Adfree-tube-landing)
-5. 🚀 Published release [AdFree Tube 2.3.5](https://github.com/rajkumar30598/Adfree-tube-landing/releases/tag/v2.3.5) in [rajkumar30598/Adfree-tube-landing](https://github.com/rajkumar30598/Adfree-tube-landing)
+1. 🎉 Merged PR [#3](https://github.com/rajkumar30598/dev-path/pull/3) in [rajkumar30598/dev-path](https://github.com/rajkumar30598/dev-path)
+2. 💪 Opened PR [#3](https://github.com/rajkumar30598/dev-path/pull/3) in [rajkumar30598/dev-path](https://github.com/rajkumar30598/dev-path)
+3. 🎉 Merged PR [#2](https://github.com/rajkumar30598/dev-path/pull/2) in [rajkumar30598/dev-path](https://github.com/rajkumar30598/dev-path)
+4. 💪 Opened PR [#2](https://github.com/rajkumar30598/dev-path/pull/2) in [rajkumar30598/dev-path](https://github.com/rajkumar30598/dev-path)
+5. 🎉 Merged PR [#1](https://github.com/rajkumar30598/dev-path/pull/1) in [rajkumar30598/dev-path](https://github.com/rajkumar30598/dev-path)
 <!--END_SECTION:activity-->
 
 ---
