@@ -122,7 +122,7 @@ From HTML and JavaScript through Angular, React, Node, NestJS and SQL to Docker,
 - 🔒 Tools run in your browser, so files never leave your device
 
 <p>
-  <a href="https://pdfeditdesk.netlify.app/"><img src="https://img.shields.io/badge/Try_it-Open-E5322D?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Try PDF Toolkit"></a>
+  <a href="https://pdfeditdesk.netlify.app/"><img src="https://img.shields.io/badge/Try_it-Open-E5322D?style=for-the-badge&logo=files&logoColor=white" alt="Try PDF Toolkit"></a>
   <img src="https://img.shields.io/badge/Source-Private-555555?style=for-the-badge&logo=github&logoColor=white" alt="Source is private">
 </p>
 
