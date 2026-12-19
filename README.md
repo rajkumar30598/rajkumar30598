@@ -14,6 +14,7 @@
 
 <p align="center">
   <a href="#-my-apps">Apps</a> ·
+  <a href="#-devpath">DevPath</a> ·
   <a href="#-experience">Experience</a> ·
   <a href="#️-tech-i-use">Tech</a> ·
   <a href="#-other-projects">Projects</a> ·
@@ -26,6 +27,7 @@
 Frontend engineer with 4+ years building scalable web apps in **Angular** and **React** — reusable component libraries, design systems and real-time, high-volume interfaces. On the side I ship my own Android apps.
 
 - 📱 My apps: **[AdFree Tube](https://rajkumar30598.github.io/Adfree-tube-landing/)** and **[Rookwise](https://rajkumar30598.github.io/rookwise-site/)**
+- 📚 Free course: **[DevPath](https://dev-path.rajkumar-30-5-98.workers.dev/)**, zero to full-stack and DevOps
 - 🧱 Currently building a platform-wide UI component library at Neutrinos
 - 🏆 Finalist, Smart India Hackathon 2019
 - 💬 Ask me about Angular, RxJS, NgRx, design systems or real-time UIs
@@ -78,6 +80,27 @@ Learn chess from zero and get better with every game — free, no ads, works off
   <img src="https://rajkumar30598.github.io/rookwise-site/img/app/home.jpg" width="30%" alt="Home">
   <img src="https://rajkumar30598.github.io/rookwise-site/img/app/review.jpg" width="30%" alt="Game review">
   <img src="https://rajkumar30598.github.io/rookwise-site/img/app/puzzles.jpg" width="30%" alt="Puzzles">
+</p>
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+---
+
+## 📚 DevPath
+
+**[DevPath](https://dev-path.rajkumar-30-5-98.workers.dev/)** — *A free, self-paced path from zero to full-stack and DevOps.*
+
+From HTML and JavaScript through Angular, React, Node, NestJS and SQL to Docker, Kubernetes, CI/CD, cloud and system design.
+
+- 📖 85 topics, 2,111 lessons and 340 runnable examples
+- 🎯 2,555 interview questions, including 462 real-world scenarios
+- 🧑‍💻 Code-editor style UI: explorer, tabs, outline, quick open (`Ctrl/Cmd + K`)
+- 🔒 No sign-up: progress stays in your browser
+- ⚡ Plain HTML, CSS and JS, no build step
+
+<p>
+  <a href="https://dev-path.rajkumar-30-5-98.workers.dev/"><img src="https://img.shields.io/badge/Start_learning-Open-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Start learning"></a>
+  <a href="https://github.com/rajkumar30598/dev-path"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source on GitHub"></a>
 </p>
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
