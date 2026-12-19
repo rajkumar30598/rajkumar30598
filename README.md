@@ -105,6 +105,12 @@ From HTML and JavaScript through Angular, React, Node, NestJS and SQL to Docker,
   <a href="https://github.com/rajkumar30598/dev-path"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source on GitHub"></a>
 </p>
 
+<p align="center">
+  <a href="https://dev-path.rajkumar-30-5-98.workers.dev/#roadmap"><img src="assets/screens/dp-roadmap.jpg" width="32%" alt="DevPath learning path"></a>
+  <a href="https://dev-path.rajkumar-30-5-98.workers.dev/#cs-basics-binary"><img src="assets/screens/dp-lesson.jpg" width="32%" alt="DevPath lesson"></a>
+  <a href="https://dev-path.rajkumar-30-5-98.workers.dev/#basics-interview"><img src="assets/screens/dp-interview.jpg" width="32%" alt="DevPath interview questions"></a>
+</p>
+
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
 ---
@@ -124,6 +130,12 @@ From HTML and JavaScript through Angular, React, Node, NestJS and SQL to Docker,
 <p>
   <a href="https://pdfeditdesk.netlify.app/"><img src="https://img.shields.io/badge/Try_it-Open-E5322D?style=for-the-badge&logo=files&logoColor=white" alt="Try PDF Toolkit"></a>
   <img src="https://img.shields.io/badge/Source-Private-555555?style=for-the-badge&logo=github&logoColor=white" alt="Source is private">
+</p>
+
+<p align="center">
+  <a href="https://pdfeditdesk.netlify.app/"><img src="assets/screens/pdf-home.jpg" width="32%" alt="PDF Toolkit home"></a>
+  <a href="https://pdfeditdesk.netlify.app/#all-tools"><img src="assets/screens/pdf-tools.jpg" width="32%" alt="PDF Toolkit all tools"></a>
+  <a href="https://pdfeditdesk.netlify.app/chat"><img src="assets/screens/pdf-chat.jpg" width="32%" alt="PDF Toolkit AI chat"></a>
 </p>
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
