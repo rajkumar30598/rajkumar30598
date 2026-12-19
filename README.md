@@ -15,6 +15,7 @@
 <p align="center">
   <a href="#-my-apps">Apps</a> ·
   <a href="#-devpath">DevPath</a> ·
+  <a href="#-pdf-toolkit">PDF Toolkit</a> ·
   <a href="#-experience">Experience</a> ·
   <a href="#️-tech-i-use">Tech</a> ·
   <a href="#-other-projects">Projects</a> ·
@@ -28,6 +29,7 @@ Frontend engineer with 4+ years building scalable web apps in **Angular** and **
 
 - 📱 My apps: **[AdFree Tube](https://rajkumar30598.github.io/Adfree-tube-landing/)** and **[Rookwise](https://rajkumar30598.github.io/rookwise-site/)**
 - 📚 Free course: **[DevPath](https://dev-path.rajkumar-30-5-98.workers.dev/)**, zero to full-stack and DevOps
+- 📄 Free PDF tools: **[PDF Toolkit](https://pdfeditdesk.netlify.app/)**, 45 tools plus AI chat with your PDF
 - 🧱 Currently building a platform-wide UI component library at Neutrinos
 - 🏆 Finalist, Smart India Hackathon 2019
 - 💬 Ask me about Angular, RxJS, NgRx, design systems or real-time UIs
@@ -107,6 +109,27 @@ From HTML and JavaScript through Angular, React, Node, NestJS and SQL to Docker,
 
 ---
 
+## 📄 PDF Toolkit
+
+**[PDF Toolkit](https://pdfeditdesk.netlify.app/)** — *Every PDF tool you need, free and private.*
+
+45 tools to edit, organize, convert and chat with your PDFs, with no sign-up.
+
+- 🤖 AI tools: chat with your PDF, summarize, translate, and make flashcards and questions (Claude, ChatGPT or Gemini, bring your own key)
+- ✏️ Edit, annotate, fill forms, crop, watermark and read aloud
+- 🧩 Merge, split, organize, rotate and number pages
+- 🔄 Convert to and from Word, Excel, JPG and text, plus OCR and scan to PDF
+- 🔒 Tools run in your browser, so files never leave your device
+
+<p>
+  <a href="https://pdfeditdesk.netlify.app/"><img src="https://img.shields.io/badge/Try_it-Open-E5322D?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Try PDF Toolkit"></a>
+  <img src="https://img.shields.io/badge/Source-Private-555555?style=for-the-badge&logo=github&logoColor=white" alt="Source is private">
+</p>
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+---
+
 ## 💼 Experience
 
 **Neutrinos** — Software Development Engineer II<br>
@@ -154,10 +177,6 @@ From HTML and JavaScript through Angular, React, Node, NestJS and SQL to Docker,
 ---
 
 ## 🧪 Other projects
-
-**[PDF Toolkit](https://pdfeditdesk.netlify.app/)** · [live demo](https://pdfeditdesk.netlify.app/) <sub>🔒 private source</sub><br>
-All-in-one PDF web app with **AI chat with your PDF** (Claude, ChatGPT or Gemini, bring your own key). Merge, split, organize, rotate, convert and password-protect, all 100% in the browser, so files never leave your device.<br>
-<sub>Next.js · React · pdf-lib · pdf.js</sub>
 
 **[Local-Cursor-POC](https://github.com/rajkumar30598/Local-Cursor-POC)**<br>
 Cursor-style AI code editor running fully locally on Ollama: chat with file context, inline edits, git panel, terminal.<br>
