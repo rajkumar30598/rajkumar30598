@@ -155,6 +155,10 @@ From HTML and JavaScript through Angular, React, Node, NestJS and SQL to Docker,
 
 ## 🧪 Other projects
 
+**PDF Toolkit** <sub>🔒 private source</sub><br>
+All-in-one PDF web app with **AI chat with your PDF** (Claude, ChatGPT or Gemini, bring your own key). Merge, split, organize, rotate, convert and password-protect, all 100% in the browser, so files never leave your device.<br>
+<sub>Next.js · React · pdf-lib · pdf.js</sub>
+
 **[Local-Cursor-POC](https://github.com/rajkumar30598/Local-Cursor-POC)**<br>
 Cursor-style AI code editor running fully locally on Ollama: chat with file context, inline edits, git panel, terminal.<br>
 <sub>React · Monaco · Express · Ollama</sub>
