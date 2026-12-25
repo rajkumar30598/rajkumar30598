@@ -28,7 +28,7 @@
 Frontend engineer with 4+ years building scalable web apps in **Angular** and **React** — reusable component libraries, design systems and real-time, high-volume interfaces. On the side I ship my own Android apps.
 
 - 📱 My apps: **[AdFree Tube](https://rajkumar30598.github.io/Adfree-tube-landing/)** and **[Rookwise](https://rajkumar30598.github.io/rookwise-site/)**
-- 📚 Free course: **[DevPath](https://dev-path.rajkumar-30-5-98.workers.dev/)**, zero to full-stack and DevOps
+- 📚 Free course: **[DevPath](https://dev-path.cloudyard.workers.dev/)**, zero to full-stack and DevOps
 - 📄 Free PDF tools: **[PDF Toolkit](https://pdfeditdesk.netlify.app/)**, 45 tools plus AI chat with your PDF
 - 🧱 Currently building a platform-wide UI component library at Neutrinos
 - 🏆 Finalist, Smart India Hackathon 2019
@@ -90,7 +90,7 @@ Learn chess from zero and get better with every game — free, no ads, works off
 
 ## 📚 DevPath
 
-**[DevPath](https://dev-path.rajkumar-30-5-98.workers.dev/)** — *A free, self-paced path from zero to full-stack and DevOps.*
+**[DevPath](https://dev-path.cloudyard.workers.dev/)** — *A free, self-paced path from zero to full-stack and DevOps.*
 
 From HTML and JavaScript through Angular, React, Node, NestJS and SQL to Docker, Kubernetes, CI/CD, cloud and system design.
 
@@ -101,14 +101,14 @@ From HTML and JavaScript through Angular, React, Node, NestJS and SQL to Docker,
 - ⚡ Plain HTML, CSS and JS, no build step
 
 <p>
-  <a href="https://dev-path.rajkumar-30-5-98.workers.dev/"><img src="https://img.shields.io/badge/Start_learning-Open-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Start learning"></a>
+  <a href="https://dev-path.cloudyard.workers.dev/"><img src="https://img.shields.io/badge/Start_learning-Open-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Start learning"></a>
   <a href="https://github.com/rajkumar30598/dev-path"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source on GitHub"></a>
 </p>
 
 <p align="center">
-  <a href="https://dev-path.rajkumar-30-5-98.workers.dev/#roadmap"><img src="assets/screens/dp-roadmap.jpg" width="32%" alt="DevPath learning path"></a>
-  <a href="https://dev-path.rajkumar-30-5-98.workers.dev/#cs-basics-binary"><img src="assets/screens/dp-lesson.jpg" width="32%" alt="DevPath lesson"></a>
-  <a href="https://dev-path.rajkumar-30-5-98.workers.dev/#basics-interview"><img src="assets/screens/dp-interview.jpg" width="32%" alt="DevPath interview questions"></a>
+  <a href="https://dev-path.cloudyard.workers.dev/#roadmap"><img src="assets/screens/dp-roadmap.jpg" width="32%" alt="DevPath learning path"></a>
+  <a href="https://dev-path.cloudyard.workers.dev/#cs-basics-binary"><img src="assets/screens/dp-lesson.jpg" width="32%" alt="DevPath lesson"></a>
+  <a href="https://dev-path.cloudyard.workers.dev/#basics-interview"><img src="assets/screens/dp-interview.jpg" width="32%" alt="DevPath interview questions"></a>
 </p>
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
@@ -189,6 +189,10 @@ From HTML and JavaScript through Angular, React, Node, NestJS and SQL to Docker,
 ---
 
 ## 🧪 Other projects
+
+**[sakthivel-portfolio](https://github.com/rajkumar30598/sakthivel-portfolio)** · [live site](https://sakthivel-vellaidurai.cloudyard.workers.dev/)<br>
+Portfolio and consultancy site for a hospital project manager, with an animated 3D hospital, project details and a downloadable PDF profile.<br>
+<sub>React · TypeScript · Vite · Cloudflare</sub>
 
 **[Local-Cursor-POC](https://github.com/rajkumar30598/Local-Cursor-POC)**<br>
 Cursor-style AI code editor running fully locally on Ollama: chat with file context, inline edits, git panel, terminal.<br>
