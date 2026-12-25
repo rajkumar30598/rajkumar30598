@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://rajkumarv-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://rajkumarv-portfolio.cloudyard.workers.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/rajkumar-v-b11282225/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:rajkumar30598@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=rajkumar30598&style=for-the-badge&color=3178C6&label=Profile+views" alt="Profile views">
@@ -29,7 +29,7 @@ Frontend engineer with 4+ years building scalable web apps in **Angular** and **
 
 - 📱 My apps: **[AdFree Tube](https://rajkumar30598.github.io/Adfree-tube-landing/)** and **[Rookwise](https://rajkumar30598.github.io/rookwise-site/)**
 - 📚 Free course: **[DevPath](https://dev-path.cloudyard.workers.dev/)**, zero to full-stack and DevOps
-- 📄 Free PDF tools: **[PDF Toolkit](https://pdfeditdesk.netlify.app/)**, 45 tools plus AI chat with your PDF
+- 📄 Free PDF tools: **[PDF Toolkit](https://pdf-toolkit.cloudyard.workers.dev/)**, 45 tools plus AI chat with your PDF
 - 🧱 Currently building a platform-wide UI component library at Neutrinos
 - 🏆 Finalist, Smart India Hackathon 2019
 - 💬 Ask me about Angular, RxJS, NgRx, design systems or real-time UIs
@@ -117,7 +117,7 @@ From HTML and JavaScript through Angular, React, Node, NestJS and SQL to Docker,
 
 ## 📄 PDF Toolkit
 
-**[PDF Toolkit](https://pdfeditdesk.netlify.app/)** — *Every PDF tool you need, free and private.*
+**[PDF Toolkit](https://pdf-toolkit.cloudyard.workers.dev/)** — *Every PDF tool you need, free and private.*
 
 45 tools to edit, organize, convert and chat with your PDFs, with no sign-up.
 
@@ -128,14 +128,14 @@ From HTML and JavaScript through Angular, React, Node, NestJS and SQL to Docker,
 - 🔒 Tools run in your browser, so files never leave your device
 
 <p>
-  <a href="https://pdfeditdesk.netlify.app/"><img src="https://img.shields.io/badge/Try_it-Open-E5322D?style=for-the-badge&logo=files&logoColor=white" alt="Try PDF Toolkit"></a>
+  <a href="https://pdf-toolkit.cloudyard.workers.dev/"><img src="https://img.shields.io/badge/Try_it-Open-E5322D?style=for-the-badge&logo=files&logoColor=white" alt="Try PDF Toolkit"></a>
   <img src="https://img.shields.io/badge/Source-Private-555555?style=for-the-badge&logo=github&logoColor=white" alt="Source is private">
 </p>
 
 <p align="center">
-  <a href="https://pdfeditdesk.netlify.app/"><img src="assets/screens/pdf-home.jpg" width="32%" alt="PDF Toolkit home"></a>
-  <a href="https://pdfeditdesk.netlify.app/#all-tools"><img src="assets/screens/pdf-tools.jpg" width="32%" alt="PDF Toolkit all tools"></a>
-  <a href="https://pdfeditdesk.netlify.app/chat"><img src="assets/screens/pdf-chat.jpg" width="32%" alt="PDF Toolkit AI chat"></a>
+  <a href="https://pdf-toolkit.cloudyard.workers.dev/"><img src="assets/screens/pdf-home.jpg" width="32%" alt="PDF Toolkit home"></a>
+  <a href="https://pdf-toolkit.cloudyard.workers.dev/#all-tools"><img src="assets/screens/pdf-tools.jpg" width="32%" alt="PDF Toolkit all tools"></a>
+  <a href="https://pdf-toolkit.cloudyard.workers.dev/chat"><img src="assets/screens/pdf-chat.jpg" width="32%" alt="PDF Toolkit AI chat"></a>
 </p>
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
